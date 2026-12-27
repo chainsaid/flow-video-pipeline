@@ -1,0 +1,26 @@
+{
+  "title": "The Last Lighthouse",
+  "duration_seconds": 60,
+  "segments": [
+    {
+      "id": "01-arrival",
+      "seconds": 15,
+      "prompt": "Cinematic miniature fantasy film, no text, no subtitles, no voiceover. A small round brass robot with one large glass eye lens, thin copper limbs, and a tiny blue core glowing in its chest rows a weathered wooden boat across a quiet pink-gold sea toward a rocky lighthouse island at sunrise. The robot carries a small leather toolbox. Wide establishing shot, gentle waves, slow push-in, warm golden-hour light, realistic water, detailed brass textures, shallow depth of field. The robot looks up at the tall lighthouse and notices the lamp is completely dark."
+    },
+    {
+      "id": "02-broken-light",
+      "seconds": 15,
+      "prompt": "Cinematic miniature fantasy film, no text, no subtitles, no voiceover. The same small round brass robot with one large glass eye lens, thin copper limbs, and a tiny blue core in its chest enters the dusty lighthouse as storm clouds gather outside. It opens an iron service panel and discovers a cracked crystal lens and jammed copper gears. Close-ups of the robot's glass eye reflecting sparks as it repairs the mechanism frantically with tiny tools. Rain streaks the windows, thunder approaches, warm practical lamps contrast with cold blue storm light, detailed brass textures, shallow depth of field."
+    },
+    {
+      "id": "03-storm-climax",
+      "seconds": 15,
+      "prompt": "Cinematic miniature fantasy film, no text, no subtitles, no voiceover. During a violent lightning storm, the same small round brass robot with one large glass eye lens, thin copper limbs, and a glowing blue chest core climbs the lighthouse spiral staircase carrying the heavy cracked crystal. A gear snaps and the mechanism stalls. The robot climbs inside the lamp mechanism, opens its chest panel, and connects its own blue core to the lighthouse circuit. Dramatic close-ups, rain and mist, flashing lightning, high tension, realistic metal and glass, shallow depth of field."
+    },
+    {
+      "id": "04-dawn-resolution",
+      "seconds": 15,
+      "prompt": "Cinematic miniature fantasy film, no text, no subtitles, no voiceover. The lighthouse beam suddenly ignites and cuts through the dark storm, guiding tiny ships safely away from the rocks. The rain fades into dawn and the sea becomes calm. The same small round brass robot with one large glass eye lens and thin copper limbs sits exhausted on the lighthouse balcony, its blue chest core dim but still glowing. It looks at the safe ships and gives a small satisfied smile. Slow pull-back from the lighthouse at sunrise, warm hopeful light, cinematic ending, detailed textures."
+    }
+  ]
+}
